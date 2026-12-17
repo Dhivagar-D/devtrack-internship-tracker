@@ -132,8 +132,10 @@ devtrack-internship-tracker/
 │   └── package.json
 │
 ├── docs/
+│   ├── AI_DEVELOPMENT_LOG.md
 │   └── screenshots/
-│       └── AI_DEVELOPMENT_LOG.md
+│       ├── devtrack-dashboard.png
+│       └── Code0 prompt and review screenshots
 │
 ├── .gitignore
 └── README.md
