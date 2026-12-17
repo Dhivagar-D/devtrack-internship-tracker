@@ -86,20 +86,31 @@ Users can create, view, update, delete, search, and filter their applications th
 DevTrack follows a client-server architecture.
 
 
-The outer code fence above is illustrative: in your actual README, use exactly three backticks at the beginning and end of the diagram, with no extra backticks.
 
-Do the same for the project folder structure and JSON examples.
+## 🏗️ Application Architecture
 
-## What I recommend after this
+DevTrack follows a client-server architecture.
 
-1. Fix Markdown formatting.
-2. Add professional technology badges.
-3. Add actual application screenshots.
-4. Verify installation instructions against your project.
-5. Commit and push the final README.
-6. Deploy the application online.
+```text
+       USER
+         |
+         v
+   REACT FRONTEND
+         |
+         | HTTP Requests
+         v
+   EXPRESS REST API
+         |
+         v
+      NODE.JS
+         |
+         v
+    MONGOOSE ODM
+         |
+         v
+      MONGODB
+```
 
-**First, let's fix the Markdown formatting.** Open your README and tell me when you've reached the Application Architecture section. We'll do it one section at a time.
 ### Architecture Flow
 
 1. The user interacts with the React frontend.
@@ -109,7 +120,7 @@ Do the same for the project folder structure and JSON examples.
 5. MongoDB stores and retrieves application records.
 6. The backend returns responses to the frontend.
 
----
+
 
 ## 📂 Project Structure
 
