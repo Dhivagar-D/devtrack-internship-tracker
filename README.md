@@ -1,59 +1,52 @@
-# 🚀 DevTrack – Internship & Job Application Tracker
+ # 🚀 DevTrack – Internship & Job Application Tracker
 
-\<p align="center">
-&#x20; \<strong>A MERN-stack application to manage, organize, and track internship and job applications in one place.\</strong>
-\</p>
+A MERN-stack web application designed to help students manage, organize, and track their internship and job applications in one centralized dashboard.
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Frontend-React-blue?logo=react](https://img.shields.io/badge/Frontend-React-blue?logo=react)" />
-&#x20; \<img src="[https://img.shields.io/badge/Backend-Node.js-green?logo=node.js](https://img.shields.io/badge/Backend-Node.js-green?logo=node.js)" />
-&#x20; \<img src="[https://img.shields.io/badge/Database-MongoDB-darkgreen?logo=mongodb](https://img.shields.io/badge/Database-MongoDB-darkgreen?logo=mongodb)" />
-&#x20; \<img src="[https://img.shields.io/badge/API-Express.js-black?logo=express](https://img.shields.io/badge/API-Express.js-black?logo=express)" />
-&#x20; \<img src="[https://img.shields.io/badge/Build-Vite-purple?logo=vite](https://img.shields.io/badge/Build-Vite-purple?logo=vite)" />
-\</p>
+DevTrack makes the job application process easier by allowing users to maintain application details, monitor recruitment progress, search applications, and view application statistics.
+
+**GitHub Repository:** https://github.com/Dhivagar-D/devtrack-internship-tracker
 
 ---
 
-## 📌 About the Project
+## 📌 1. Project Description
 
-**DevTrack** is an Internship and Job Application Tracker developed using the MERN stack (MongoDB, Express.js, React.js, and Node.js).
+DevTrack is a full-stack Internship and Job Application Tracker developed using the MERN stack (MongoDB, Express.js, React.js, and Node.js).
 
-Searching and applying for internships and jobs can become difficult when application details are maintained across multiple platforms. DevTrack provides a centralized platform to organize applications and monitor recruitment progress.
+Students often apply for multiple internships and job opportunities through different platforms. Managing company names, job roles, application dates, interview updates, and application statuses can become difficult.
 
-Users can create, view, update, delete, search, and filter their applications through a simple dashboard.
+DevTrack solves this problem by providing a centralized platform where users can manage their applications and track their recruitment progress.
 
-### 🎯 Project Objectives
+### Project Objectives
 
 - Simplify internship and job application management.
-- Maintain application details in one centralized location.
-- Track recruitment progress through different application statuses.
+- Maintain application details in one place.
+- Monitor recruitment progress.
 - Search applications by company name or job role.
-- Provide a dashboard for monitoring application statistics.
+- View application statistics through a dashboard.
 
 ---
 
-## ✨ Features
+## ✨ 2. Features and Functionality
 
-| Feature             | Description                                                           |
-| ------------------- | --------------------------------------------------------------------- |
-| Add Applications    | Create new internship and job application records.                    |
-| View Applications   | Display saved application details.                                    |
-| Update Applications | Edit application information and status.                              |
-| Delete Applications | Remove unwanted application records.                                  |
-| Status Tracking     | Track Applied, Assessment, Interview, Offered, and Rejected statuses. |
-| Search              | Search applications by company or role.                               |
-| Status Filtering    | Filter applications based on recruitment status.                      |
-| Dashboard           | View application statistics and status counts.                        |
-| Data Persistence    | Store application records in MongoDB.                                 |
-| Server Validation   | Validate incoming application data.                                   |
-| Error Handling      | Centralized backend error handling.                                   |
+| Feature | Description |
+|---|---|
+| Add Applications | Add new internship and job application details. |
+| View Applications | Display all saved applications. |
+| Update Applications | Edit existing application information. |
+| Delete Applications | Remove unwanted application records. |
+| Status Tracking | Track Applied, Assessment, Interview, Offered, and Rejected statuses. |
+| Search | Search applications by company name or job role. |
+| Status Filtering | Filter applications based on recruitment status. |
+| Dashboard | View application statistics and status counts. |
+| Data Persistence | Store application records in MongoDB. |
+| Input Validation | Validate application data on the server. |
+| Error Handling | Handle backend errors and invalid requests. |
 
 ---
 
-## 🛠️ Technology Stack
+## 🛠️ 3. Technologies Used
 
 ### Frontend
-
 - React.js
 - Vite
 - JavaScript
@@ -61,19 +54,17 @@ Users can create, view, update, delete, search, and filter their applications th
 - CSS3
 
 ### Backend
-
 - Node.js
 - Express.js
 - REST API
 
 ### Database
-
 - MongoDB
 - Mongoose ODM
 
 ### Development Tools
-
 - Visual Studio Code
+- Code0 (OpenAI Codex)
 - Git
 - GitHub
 - npm
@@ -81,75 +72,68 @@ Users can create, view, update, delete, search, and filter their applications th
 
 ---
 
-## 🏗️ Application Architecture
+## 🏗️ 4. Application Architecture
 
 DevTrack follows a client-server architecture.
 
 ```text
-       USER
-         |
-         v
-   REACT FRONTEND
-         |
-         | HTTP Requests
-         v
-   EXPRESS REST API
-         |
-         v
-      NODE.JS
-         |
-         v
-    MONGOOSE ODM
-         |
-         v
-      MONGODB
+             USER
+               |
+               v
+        REACT FRONTEND
+          (Vite)
+               |
+               | HTTP Requests
+               v
+        EXPRESS REST API
+               |
+               v
+            NODE.JS
+               |
+               v
+          MONGOOSE ODM
+               |
+               v
+            MONGODB
 ```
 
-### Architecture Flow
+### Architecture Workflow
 
 1. The user interacts with the React frontend.
 2. The frontend sends HTTP requests to the Express backend.
 3. Node.js processes the incoming requests.
-4. Mongoose communicates with MongoDB.
-5. MongoDB stores and retrieves application records.
-6. The backend returns responses to the frontend.
+4. Express routes handle application CRUD operations.
+5. Mongoose communicates with MongoDB.
+6. MongoDB stores and retrieves application records.
+7. The backend returns responses to the frontend.
 
----
-
-## 📂 Project Structure
+### Project Structure
 
 ```text
-devtrack-mern-starter/
+devtrack-internship-tracker/
 │
 ├── client/
 │   ├── src/
 │   │   ├── App.jsx
 │   │   ├── main.jsx
 │   │   └── styles.css
-│   │
 │   ├── index.html
 │   ├── package.json
-│   ├── package-lock.json
 │   └── vite.config.js
 │
 ├── server/
 │   ├── src/
 │   │   ├── models/
 │   │   │   └── Application.js
-│   │   │
 │   │   ├── routes/
 │   │   │   └── applicationRoutes.js
-│   │   │
 │   │   ├── app.js
 │   │   └── server.js
-│   │
-│   ├── package.json
-│   └── package-lock.json
+│   └── package.json
 │
 ├── docs/
 │   └── screenshots/
-│       ├── AI_DEVELOPMENT_LOG.md
-│       └── Code0 activity screenshots
+│       └── AI_DEVELOPMENT_LOG.md
 │
 ├── .gitignore
 └── README.md
@@ -157,13 +141,11 @@ devtrack-mern-starter/
 
 ---
 
-## ⚙️ Installation and Setup
-
-Follow these steps to run DevTrack locally.
+## ⚙️ 5. Installation and Setup
 
 ### Prerequisites
 
-Install the following before starting:
+Install the following tools:
 
 - [Node.js](https://nodejs.org/) (version 20 or above)
 - npm
@@ -171,19 +153,21 @@ Install the following before starting:
 - [Visual Studio Code](https://code.visualstudio.com/)
 - Git
 
-### 1. Clone the Repository
+### Step 1: Clone the Repository
+
+Open your terminal and execute:
 
 ```bash
 git clone https://github.com/Dhivagar-D/devtrack-internship-tracker.git
 ```
 
-Navigate into the project:
+Navigate to the project directory:
 
 ```bash
 cd devtrack-internship-tracker
 ```
 
-### 2. Configure the Backend
+### Step 2: Configure the Backend
 
 Navigate to the server directory:
 
@@ -191,7 +175,7 @@ Navigate to the server directory:
 cd server
 ```
 
-Install dependencies:
+Install the dependencies:
 
 ```bash
 npm install
@@ -206,21 +190,25 @@ PORT=5000
 MONGO_URI=your_mongodb_connection_string
 ```
 
-Replace the MongoDB connection string with your local MongoDB URI or MongoDB Atlas connection string.
+Replace `your_mongodb_connection_string` with your MongoDB local or Atlas connection string.
 
-Start the backend:
+**Important:** Never upload your actual `.env` file or database credentials to GitHub.
+
+### Step 3: Start the Backend
+
+Inside the `server` directory, execute:
 
 ```bash
 npm run dev
 ```
 
-Backend URL:
+Backend server:
 
 ```text
 http://localhost:5000
 ```
 
-### 3. Configure the Frontend
+### Step 4: Configure the Frontend
 
 Open another terminal and navigate to the client directory:
 
@@ -228,7 +216,7 @@ Open another terminal and navigate to the client directory:
 cd client
 ```
 
-Install dependencies:
+Install the dependencies:
 
 ```bash
 npm install
@@ -240,160 +228,179 @@ Start the frontend development server:
 npm run dev
 ```
 
-Open the URL provided by Vite. Normally:
+### Step 5: Open the Application
+
+Open the Vite URL displayed in your terminal. The default URL is:
 
 ```text
 http://localhost:5173
 ```
 
-### 4. Run the Application
-
-Make sure:
-
-- MongoDB is running and accessible.
-- The backend server is running on port 5000.
-- The frontend development server is running.
-
-You can now use DevTrack through your browser.
+Make sure MongoDB and the backend server are running before accessing the application.
 
 ---
 
-## 🔗 API Documentation
+## 🔗 6. API Endpoints
 
 The backend provides REST API endpoints for managing internship and job applications.
 
-Base URL:
+**Base URL:**
 
 ```text
 http://localhost:5000/api
 ```
 
-### Application Endpoints
+### Application API
 
-| Method | Endpoint            | Description                     |
-| ------ | ------------------- | ------------------------------- |
-| GET    | `/applications`     | Retrieve all applications       |
-| GET    | `/applications/:id` | Retrieve a specific application |
-| POST   | `/applications`     | Create a new application        |
-| PUT    | `/applications/:id` | Update an existing application  |
-| DELETE | `/applications/:id` | Delete an application           |
-| GET    | `/health`           | Check backend health            |
+| HTTP Method | Endpoint | Description |
+|---|---|---|
+| GET | `/applications` | Retrieve all applications |
+| GET | `/applications/:id` | Retrieve a specific application |
+| POST | `/applications` | Create a new application |
+| PUT | `/applications/:id` | Update an application |
+| DELETE | `/applications/:id` | Delete an application |
+| GET | `/health` | Check backend API health |
 
-### Search and Filtering
+### Search Applications
 
 Search by company or role:
 
-```http
+```text
 GET /api/applications?q=Microsoft
 ```
 
 Filter by application status:
 
-```http
+```text
 GET /api/applications?status=Interview
 ```
 
 Combine search and filtering:
 
-```http
+```text
 GET /api/applications?status=Interview&q=Microsoft
 ```
 
-### Example POST Request
+---
 
-```json
-{
-  "company": "Microsoft",
-  "role": "Software Developer Intern",
-  "status": "Applied",
-  "appliedDate": "2026-12-17",
-  "location": "Remote",
-  "jobUrl": "https://example.com/jobs/123",
-  "notes": "MERN practical assessment"
-}
-```
+## Testing status and known limitations
+
+- The repository does not currently include an automated test suite or test scripts.
+- The Code0 activity log contains proposed manual test cases; it does not claim that CRUD API or MongoDB persistence tests were executed.
+- Before submission, manually verify creating, listing, updating, and deleting an application, along with search, status filtering, and invalid form/API input.
+- The application has no authentication or per-user data ownership; records are shared by clients that can access the API.
+- The client loads the application list and filters it locally. Pagination is not implemented.
 
 ---
 
-## 🧪 Testing Checklist
+## 📸 7. Screenshots and Demonstration
 
-The following tests can be used to verify application functionality.
+### Application dashboard
 
-- [ ] Create a new application.
-- [ ] Verify that the application appears in the dashboard.
-- [ ] Refresh the page and verify data persistence.
-- [ ] Test form validation with missing company and role fields.
-- [ ] Update an existing application.
-- [ ] Change the application status.
-- [ ] Search by company name.
-- [ ] Search by job role.
-- [ ] Filter applications by status.
-- [ ] Delete an application.
-- [ ] Verify backend error handling.
-- [ ] Test invalid and non-existent application IDs using Postman.
-- [ ] Verify database connection error handling.
+![DevTrack application dashboard](docs/screenshots/devtrack-dashboard.png)
 
----
+The screenshot shows the dashboard with application totals, search and status filtering, and a saved application. To try the workflow yourself, run the app locally and:
 
-## 📸 Screenshots and Demo
+1. Select **Add application** and enter an opportunity.
+2. Save it and view the updated dashboard.
+3. Search or filter applications, then edit or delete a record.
 
-Application screenshots and a live demo will be added here after capturing and verifying the running application.
+### Code0 development evidence
 
-Suggested screenshots:
+The following is one of the Code0 review screenshots. The prompt and review screenshots for all five activities are in [`docs/screenshots/`](docs/screenshots/).
 
-1. Dashboard overview.
-2. Application listing.
-3. Add application form.
-4. Edit application interface.
-5. Application status tracking.
-6. Search and filtering functionality.
+![Code0 project review screenshot](docs/screenshots/code0-activity-01-review.webp)
 
-Screenshots will be maintained in:
-
-```text
-docs/screenshots/
-```
+See the [AI Development Log](docs/AI_DEVELOPMENT_LOG.md) for the full activity descriptions and evidence.
 
 ---
 
-## 🤖 Code0 AI Development Experience
+## 🤖 8. AI Development Experience – Code0
 
-This project also includes documentation of AI-assisted development activities.
+During the development and review of DevTrack, I used **Code0 (OpenAI Codex through the VS Code extension)** as an AI development assistant.
 
-The development log and supporting screenshots are maintained in:
+I used Code0 to understand the existing codebase, analyse application architecture, review database integration, identify potential bugs, examine security concerns, and prepare testing strategies.
 
-```text
-docs/screenshots/AI_DEVELOPMENT_LOG.md
-```
+Instead of blindly accepting AI-generated suggestions, I reviewed the findings and independently checked relevant project files and application behaviour.
 
-The documentation records actual development activities, AI suggestions, independent verification, and outcomes.
+### 5 Specific Tasks Completed Using Code0
 
-**Note:** Only verified activities and actual development results should be documented.
+**1. Project Architecture and Code Understanding**
+
+- Analysed the complete MERN project structure.
+- Understood frontend and backend responsibilities.
+- Reviewed React components and hooks.
+- Examined communication between React, Express, Mongoose, and MongoDB.
+- Identified potential code-quality improvements.
+
+**2. MongoDB Integration and Schema Validation**
+
+- Reviewed MongoDB connectivity using Mongoose.
+- Analysed the Application model and its fields.
+- Examined required fields, default values, and validation rules.
+- Identified potential issues involving dates, URLs, and invalid data types.
+- Prepared database validation test cases.
+
+**3. REST API and CRUD Operations**
+
+- Reviewed GET, POST, PUT, and DELETE endpoints.
+- Understood how Express routes communicate with MongoDB.
+- Analysed API request bodies and response handling.
+- Reviewed search and status-filtering functionality.
+- Prepared positive and negative API testing scenarios using Postman.
+
+**4. Debugging, Error Handling, and Security Review**
+
+- Analysed backend request-validation issues.
+- Reviewed frontend API error handling.
+- Examined environment-variable management.
+- Reviewed CORS configuration and security considerations.
+- Identified potential improvements in error responses and input validation.
+
+**5. Testing, Refactoring, and Performance Analysis**
+
+- Reviewed existing automated testing coverage.
+- Prepared manual API and frontend testing checklists.
+- Examined application loading, editing, deleting, searching, and filtering workflows.
+- Identified opportunities to improve React component organization.
+- Reviewed database pagination and performance improvements.
+
+### What I Learned Through Code0
+
+- Understanding an existing full-stack application.
+- Working with AI-assisted software development tools.
+- Analysing MongoDB schemas and database operations.
+- Understanding REST API architecture and CRUD functionality.
+- Identifying debugging and security issues.
+- Preparing effective software testing strategies.
+- Independently verifying AI-generated suggestions.
+
+**Note:** The five activities were primarily read-only analysis and planning exercises. Suggested fixes and test cases were not automatically treated as implemented changes or successful test results. The detailed activity report records these distinctions.
 
 ---
 
-## 🔮 Future Enhancements
+## 🔮 9. Future Enhancements
 
-The following features are potential improvements for future versions:
+Potential improvements for future versions:
 
-- User authentication and registration.
+- User registration and authentication.
 - Individual user dashboards.
-- Pagination for application records.
 - Application deadline reminders.
 - Interview scheduling and tracking.
 - Resume management.
-- Analytics and application success statistics.
+- Advanced application analytics.
+- Pagination for large application lists.
 - Cloud deployment.
-- Improved security and rate limiting.
+- Additional security and rate-limiting features.
 
 ---
 
-## 🔐 Security Notes
+## 🔐 10. Security Notes
 
-- Environment variables are used to store database configuration.
+- Database credentials are stored using environment variables.
 - Actual `.env` files should never be committed to GitHub.
-- MongoDB connection credentials should remain private.
-- Production deployment should include authentication, authorization, input sanitization, and appropriate security controls.
+- MongoDB connection credentials must remain private.
+- Authentication and authorization should be implemented before using the application with multiple users in production.
 
 ---
 
@@ -401,11 +408,10 @@ The following features are potential improvements for future versions:
 
 **Dhivagar D**
 
-B.Tech – Information Technology
-
+B.Tech – Information Technology  
 Kumaraguru College of Technology
 
-GitHub: [Dhivagar-D](https://github.com/Dhivagar-D)
+GitHub: https://github.com/Dhivagar-D
 
 ---
 
@@ -415,4 +421,5 @@ GitHub: [Dhivagar-D](https://github.com/Dhivagar-D)
 
 ---
 
-\<p align="center">   \<strong>Built with ❤️ using the MERN Stack\</strong> \</p>
+**Built with ❤️ using the MERN Stack**
+
