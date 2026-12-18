@@ -240,6 +240,22 @@ http://localhost:5173
 
 Make sure MongoDB and the backend server are running before accessing the application.
 
+### Deploy the Backend to Render
+
+The root-level `render.yaml` configures Render to build and start the backend from
+the `server` directory. Create or update a Render Blueprint from this repository
+and provide `MONGO_URI` when prompted. The health check uses `/api/health`.
+
+For an existing Render web service that is not managed by a Blueprint, set:
+
+- **Root Directory:** `server`
+- **Build Command:** `npm install`
+- **Start Command:** `npm start`
+- **Environment Variable:** `MONGO_URI` set to your MongoDB connection string
+
+The service name is not a start command; Render must run `npm start` to launch
+the Express server.
+
 ---
 
 ## 🔗 6. API Endpoints
